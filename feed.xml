@@ -6,8 +6,18 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sun, 29 Nov 2026 00:38:33 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 08:45:37 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ W Łódzkiem powstaje nowy park handlowy. Będą nowe sklepy i miejsca pracy ]]></title>
+<link>https://trybunalski.pl/wiadomosci/w-lodzkiem-powstaje-nowy-park-handlowy-beda-nowe-sklepy-i-miejsca-pracy/El9J1YaNp1V4dVR37ig0</link>
+<guid isPermaLink="false">1220b566a9e0df4f76a3fe4a9e563cca678dd0b8</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/60f4bc2b-14c7-4f2a-b140-63d8d0ecdec5" alt="miniatura"/></p><p>Najnowsze informacje z placu budowy przy Al. Sikorskiego w Piotrkowie Trybunalskim pokazują, że roboty idą pełną parą zarówno wewnątrz, jak i na zewnątrz budynków. Generalny wykonawca PA NOVA S.A. poinformował o zachodzących zmianach.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/60f4bc2b-14c7-4f2a-b140-63d8d0ecdec5" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/60f4bc2b-14c7-4f2a-b140-63d8d0ecdec5" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/60f4bc2b-14c7-4f2a-b140-63d8d0ecdec5"/>
+</item>
 <item>
 <title><![CDATA[ Przyczepione zakrętki to dopiero początek. Wchodzą kolejne zmiany w butelkach ]]></title>
 <link>https://trybunalski.pl/wiadomosci/przyczepione-zakretki-to-dopiero-poczatek-wchodza-kolejne-zmiany-w-butelkach/OCw5tTGlLlxATe7aCSlM</link>
@@ -49,16 +59,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/1f9246ab-55b2-47f4-8d2f-d0b248a3ccf0"/>
 </item>
 <item>
-<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
-<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
-<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
-</item>
-<item>
 <title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
 <link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
 <guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
@@ -67,6 +67,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
+</item>
+<item>
+<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
+<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
+<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
 </item>
 <item>
 <title><![CDATA[ Stopnie alarmowe w woj. łódzkim i całej Polsce. Premier podjął decyzję, służby apelują do mieszkańców ]]></title>
@@ -249,16 +259,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
-<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
-</item>
-<item>
 <title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
 <link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
 <guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
@@ -267,6 +267,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
+</item>
+<item>
+<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
+<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
@@ -1213,7 +1223,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Przyczepione zakrętki to dopiero początek.</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>W Łódzkiem powstaje nowy park handlowy.</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3549,16 +3559,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/a0b51960-953e-4270-b12b-0d64acae707f"/>
 </item>
 <item>
-<title><![CDATA[ Dziesiąty F-35 już w bazie w Łasku. Następne będą lądować do końca roku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/dziesiaty-f-35-juz-w-bazie-w-lasku-nastepne-beda-ladowac-do-konca-roku/oXucLSbrhTI0UtPfxjof</link>
-<guid isPermaLink="false">44cb5c98c0b156770da53213de9c54eaee522956</guid>
-<pubDate>Tue, 27 Oct 2026 16:04:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" alt="miniatura"/></p><p>Grupa polskich samolotów F-35 liczy już dziesięć sztuk. Najnowszy jej członek wylądował w 32 Bazie Lotnictwa Taktycznego w Łasku 27 października. Jak zapowiada dowództwo bazy, wkrótce dołączy do pozostałych, z którymi będzie realizować zadania operacyjne.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8"/>
-</item>
-<item>
 <title><![CDATA[ Między promocją z marketu a pracą artystyczną. Co Piotrkowianie kładą dziś na grobach? ]]></title>
 <link>https://trybunalski.pl/wiadomosci/miedzy-promocja-z-marketu-a-praca-artystyczna-co-piotrkowianie-klada-dzis-na-grobach/A6AIYNpSmC3RfdJuhcoQ</link>
 <guid isPermaLink="false">ca455b975a6ed86933e7a2e94155c1016027cdad</guid>
@@ -3567,6 +3567,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/aa2d6e2e-b83d-4127-b9ab-d69e12f39939" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/aa2d6e2e-b83d-4127-b9ab-d69e12f39939" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/aa2d6e2e-b83d-4127-b9ab-d69e12f39939"/>
+</item>
+<item>
+<title><![CDATA[ Dziesiąty F-35 już w bazie w Łasku. Następne będą lądować do końca roku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/dziesiaty-f-35-juz-w-bazie-w-lasku-nastepne-beda-ladowac-do-konca-roku/oXucLSbrhTI0UtPfxjof</link>
+<guid isPermaLink="false">44cb5c98c0b156770da53213de9c54eaee522956</guid>
+<pubDate>Tue, 27 Oct 2026 16:04:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" alt="miniatura"/></p><p>Grupa polskich samolotów F-35 liczy już dziesięć sztuk. Najnowszy jej członek wylądował w 32 Bazie Lotnictwa Taktycznego w Łasku 27 października. Jak zapowiada dowództwo bazy, wkrótce dołączy do pozostałych, z którymi będzie realizować zadania operacyjne.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/65f6b1a4-2781-4f0c-8d58-c0d7077121b8"/>
 </item>
 <item>
 <title><![CDATA[ Mieszkańcy pokazali, na co ich stać. Strażacy wywieźli prawie 10 ton! ]]></title>
@@ -3987,15 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/27ffa6dd-2f7f-45d2-8f1e-7c96c21e76ee" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/27ffa6dd-2f7f-45d2-8f1e-7c96c21e76ee" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/27ffa6dd-2f7f-45d2-8f1e-7c96c21e76ee"/>
-</item>
-<item>
-<title><![CDATA[ Pociągi zatrzymają się na godzinę. To niejedyna niedogodność ]]></title>
-<link>https://trybunalski.pl/wiadomosci/pociagi-zatrzymaja-sie-na-godzine-to-nie-jedyna-niedogodnosc/u92ADS6Fjj5ab6zRJ3JE</link>
-<guid isPermaLink="false">78d6c07f17244f6d26331a53669618d049f8d91c</guid>
-<pubDate>Thu, 22 Oct 2026 17:36:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/b1a5fc42-6d3e-4cdf-99f4-525500e09c92" alt="miniatura"/></p><p>W nocy z 24 na 25 października 2026 roku w Polsce nastąpi przejście z czasu letniego na zimowy. Dokładnie o godzinie 3:00 wskazówki zegarów zostaną cofnięte na 2:00. Oznacza to, że noc z soboty na niedzielę potrwa o godzinę dłużej. Dla większości Polaków zmiana będzie oznaczała możliwość dłuższego snu.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/b1a5fc42-6d3e-4cdf-99f4-525500e09c92" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/b1a5fc42-6d3e-4cdf-99f4-525500e09c92" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/b1a5fc42-6d3e-4cdf-99f4-525500e09c92"/>
 </item>
 </channel></rss>
