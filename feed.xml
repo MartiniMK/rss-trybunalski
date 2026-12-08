@@ -6,7 +6,7 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Mon, 07 Dec 2026 21:52:36 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:44:02 +0000</lastBuildDate>
 <ttl>60</ttl>
 <item>
 <title><![CDATA[ LOTTO Superliga: Piotrkowianin zainaugurował rundę rewanżową meczem ze Śląskiem Wrocław! ]]></title>
@@ -1359,16 +1359,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
-<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
-</item>
-<item>
 <title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
 <link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
 <guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
@@ -1377,6 +1367,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
+</item>
+<item>
+<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
+<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
