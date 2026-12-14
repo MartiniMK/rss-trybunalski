@@ -6,8 +6,38 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sun, 13 Dec 2026 17:32:37 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:50:23 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Nietypowa nieruchomość na sprzedaż w Piotrkowie. PKP chce za nią 100 tys. zł ]]></title>
+<link>https://trybunalski.pl/wiadomosci/nietypowa-nieruchomosc-na-sprzedaz-w-piotrkowie-pkp-chce-za-nia-100-tys-zl/BvwvWVxu6s15LeOnDvXG</link>
+<guid isPermaLink="false">21512a98c08e8dc8222cab1a8f2b94d9e436a430</guid>
+<pubDate>Mon, 14 Dec 2026 08:30:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/23357b14-0250-4a32-b05a-1eca5c2729b3" alt="miniatura"/></p><p>Wśród nieruchomości przeznaczonych do sprzedaży przez PKP S.A. znalazła się wieża ciśnień położona pomiędzy ulicami Czarną i Roosevelta, w pobliżu osiedla „Pekin”. Oferta obejmuje zarówno sam budynek, jak i prawo użytkowania wieczystego działki o powierzchni 506 metrów kwadratowych, oznaczonej numerem ewidencyjnym 17/92.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/23357b14-0250-4a32-b05a-1eca5c2729b3" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/23357b14-0250-4a32-b05a-1eca5c2729b3" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/23357b14-0250-4a32-b05a-1eca5c2729b3"/>
+</item>
+<item>
+<title><![CDATA[ Nie będzie prądu w Piotrkowie i powiecie. Sprawdź, gdzie i kiedy ]]></title>
+<link>https://trybunalski.pl/wiadomosci/nie-bedzie-pradu-w-piotrkowie-i-powiecie-sprawdz-gdzie-i-kiedy/VV0libDmUw82x2KAiQdR</link>
+<guid isPermaLink="false">68227c0ad1720eca05cff5897e52770daf73dd23</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/b0c6e748-728d-4d15-865a-f13700221672" alt="miniatura"/></p><p>Numery: 4 5 7 8 9 10 11 13 14 15 23 29</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/b0c6e748-728d-4d15-865a-f13700221672" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/b0c6e748-728d-4d15-865a-f13700221672" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/b0c6e748-728d-4d15-865a-f13700221672"/>
+</item>
+<item>
+<title><![CDATA[ Tłumy na Jarmarku Bożonarodzeniowym 2026 w Piotrkowie. Świąteczne zakupy, atrakcje i gastronomiczny niedosyt ZDJĘCIA ]]></title>
+<link>https://trybunalski.pl/wiadomosci/tlumy-na-jarmarku-bozonarodzeniowym-2026-w-piotrkowie-swiateczne-zakupy-atrakcje-i-gastronomiczny-niedosyt-zdjecia/bbWXiJx1W08hpJNDGQxz</link>
+<guid isPermaLink="false">4e31d3eb5feade7b0653625c618280ab8863c63f</guid>
+<pubDate>Sun, 13 Dec 2026 18:34:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/main-image-1600/fcc4f893-13e1-494e-bd7d-95c9c9b3ba31" alt="miniatura"/></p><p>Jarmark Bożonarodzeniowy w Rynku Trybunalskim w Piotrkowie, 13.12.2026</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/main-image-1600/fcc4f893-13e1-494e-bd7d-95c9c9b3ba31" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/main-image-1600/fcc4f893-13e1-494e-bd7d-95c9c9b3ba31" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/main-image-1600/fcc4f893-13e1-494e-bd7d-95c9c9b3ba31"/>
+</item>
 <item>
 <title><![CDATA[ Kobiety szturmem ruszyły do ZUS. Kto pracujący przed 1999 rokiem musi złożyć dokumenty? ]]></title>
 <link>https://trybunalski.pl/wiadomosci/kobiety-szturmem-ruszyly-do-zus-kto-pracujacy-przed-1999-rokiem-musi-zlozyc-dokumenty/51D8OsyPs3WzBQ7gDEPb</link>
@@ -1619,16 +1649,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/1f9246ab-55b2-47f4-8d2f-d0b248a3ccf0"/>
 </item>
 <item>
-<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
-<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
-<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
-</item>
-<item>
 <title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
 <link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
 <guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
@@ -1637,6 +1657,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
+</item>
+<item>
+<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
+<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
+<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
 </item>
 <item>
 <title><![CDATA[ Stopnie alarmowe w woj. łódzkim i całej Polsce. Premier podjął decyzję, służby apelują do mieszkańców ]]></title>
@@ -2783,7 +2813,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Kobiety pytają w ZUS o podwyżkę świadczeń.</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Nietypowa nieruchomość na sprzedaż w Piotrkowie.</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3967,35 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/dff6d681-0744-4e66-a376-50cf47ff931b" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/dff6d681-0744-4e66-a376-50cf47ff931b" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/dff6d681-0744-4e66-a376-50cf47ff931b"/>
-</item>
-<item>
-<title><![CDATA[ Urząd miasta w Piotrkowie szuka pracownika. Jakie są zarobki? ]]></title>
-<link>https://trybunalski.pl/wiadomosci/urzad-miasta-w-piotrkowie-szuka-pracownika-jakie-sa-zarobki/ogEbGDJ5kMXZu0omMEFG</link>
-<guid isPermaLink="false">74a670af7d5c5d0eea07dddc5d0e65156216c233</guid>
-<pubDate>Fri, 06 Nov 2026 09:28:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/23319377-817b-455c-8f8e-5c304adbb3de" alt="miniatura"/></p><p>Urząd Miasta Piotrkowa Trybunalskiego szuka podinspektora lub podinspektorki ds. nabywania nieruchomości oraz wypłaty odszkodowań . Osoba zatrudniona na tym stanowisku będzie prowadzić sprawy związane z nabywaniem i zamianą nieruchomości, w tym gruntów potrzebnych pod inwestycje publiczne.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/23319377-817b-455c-8f8e-5c304adbb3de" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/23319377-817b-455c-8f8e-5c304adbb3de" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/23319377-817b-455c-8f8e-5c304adbb3de"/>
-</item>
-<item>
-<title><![CDATA[ Pożar budynku w Piotrkowie. Ewakuowano 12 osób ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/pozar-budynku-w-piotrkowie-ewakuowano-12-osob/4mSJjotXRF73ZVFpwErh</link>
-<guid isPermaLink="false">eb585466e83034e83a174ce5d2b7e0897967e5da</guid>
-<pubDate>Fri, 06 Nov 2026 08:40:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/a360ade8-e628-4e2d-acbb-50cd678a2ad6" alt="miniatura"/></p><p>Do pożaru doszło w nocy z czwartku na piątek (5/6 listopada). O godz. 3:00 nad ranem strażacy otrzymali zgłoszenie, że w jednym z budynków na Wojska Polskiego wybuchł pożar. Do walki z żywiołem skierowano trzy samochody gaśnicze oraz drabinę mechaniczną. Na miejsce wysłano również samochód ratownictwa wodnego, który podczas akcji służył do napełniania butli do aparatów oddechowych.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/a360ade8-e628-4e2d-acbb-50cd678a2ad6" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/a360ade8-e628-4e2d-acbb-50cd678a2ad6" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/a360ade8-e628-4e2d-acbb-50cd678a2ad6"/>
-</item>
-<item>
-<title><![CDATA[ Państwowy spółka szuka pracownika. Wystarczy ukończona szkoła podstawowa ]]></title>
-<link>https://trybunalski.pl/wiadomosci/panstwowy-spolka-szuka-pracownika-wystarczy-ukonczona-szkola-podstawowa/5pmcDI6RpbtGKUCYjsAx</link>
-<guid isPermaLink="false">da146c66a89e59b8c5016d62efa36a1c86c2718f</guid>
-<pubDate>Fri, 06 Nov 2026 07:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/b156002d-5c30-423c-a38d-c22ec3cbc1a0" alt="miniatura"/></p><p>Rekrutację na kilka stanowisk w lokalizacji Rogowiec/Chabielice prowadzi spółka Betrans , specjalizująca się w usługach transportowych. Firma poszukuje mechanika, od którego wymaga się znajomości podstaw technologii pojazdów, umiejętności diagnozowania usterek oraz doświadczenia w pracy na stanowisku mechanik samochodowy min. 1 rok lub innym pokrewnym, przy czym mile widziane jest wykształcenie za…</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/b156002d-5c30-423c-a38d-c22ec3cbc1a0" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/b156002d-5c30-423c-a38d-c22ec3cbc1a0" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/b156002d-5c30-423c-a38d-c22ec3cbc1a0"/>
 </item>
 </channel></rss>
