@@ -6,8 +6,28 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:38:48 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:16:05 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Groźne zdarzenie na S8 pod Piotrkowem. Kierowca zasnął i wbił się w naczepę tira ]]></title>
+<link>https://trybunalski.pl/wiadomosci/na-sygnale/grozne-zdarzenie-na-s8-pod-piotrkowem-kierowca-zasnal-i-wbil-sie-w-naczepe-tira/U3CqQN7WafIeiSvsSFJB</link>
+<guid isPermaLink="false">9ecebf460704a4ee8fccd12d7c91c69479d56f1c</guid>
+<pubDate>Thu, 17 Dec 2026 21:36:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/3d17a649-82db-4142-8a6d-343570ab9384" alt="miniatura"/></p><p>W czwartek, 17 grudnia na 335km drogi ekspresowej S8 zderzyły się dwa pojazdy. Do zdarzenia doszło na wysokości miejscowości Studzianki. Służby otrzymały zgłoszenie z systemu eCall o godzinie 14:50.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/3d17a649-82db-4142-8a6d-343570ab9384" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/3d17a649-82db-4142-8a6d-343570ab9384" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/3d17a649-82db-4142-8a6d-343570ab9384"/>
+</item>
+<item>
+<title><![CDATA[ To będzie prawdziwa wędrówka gigantów. Wielkie maszyny wyruszą z województwa łódzkiego ]]></title>
+<link>https://trybunalski.pl/wiadomosci/to-bedzie-prawdziwa-wedrowka-gigantow-wielkie-maszyny-wyrusza-z-wojewodztwa-lodzkiego/qwt7qTu6TjdYL5BtYBDG</link>
+<guid isPermaLink="false">429594ccfb233a29d6015b9d5dd7d52d7cfebed9</guid>
+<pubDate>Thu, 17 Dec 2026 17:33:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/4d2dad5b-1d2c-484b-96aa-ca425491ba93" alt="miniatura"/></p><p>Od lipca 2026 roku na placu remontowym trwa rozbiórka koparki wielonaczyniowej kołowej SchRs 4600×30, znanej jako K-42 . Była to jedna z najstarszych i najbardziej zasłużonych maszyn w historii bełchatowskiej kopalni, a symbolicznie pożegnano ją w październiku 2025 roku.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4d2dad5b-1d2c-484b-96aa-ca425491ba93" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4d2dad5b-1d2c-484b-96aa-ca425491ba93" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4d2dad5b-1d2c-484b-96aa-ca425491ba93"/>
+</item>
 <item>
 <title><![CDATA[ „To jedne z lepszych wód odkrytych w Polsce”. Inwestycja w naszym powiecie z opóźnieniem, ale jest nowa data ]]></title>
 <link>https://trybunalski.pl/wiadomosci/to-jedne-z-lepszych-wod-odkrytych-w-polsce-inwestycja-w-naszym-powiecie-z-opoznieniem-ale-jest-nowa-data/ZhPZYUBkjuwcGtD6UElS</link>
@@ -3353,7 +3373,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>To będzie prawdziwa wędrówka gigantów.</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Te banknoty stracą ważność. Trzeba szybko wymienić.</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3977,25 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/e90c3562-2266-418c-b586-cb8c094d8532" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/e90c3562-2266-418c-b586-cb8c094d8532" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/e90c3562-2266-418c-b586-cb8c094d8532"/>
-</item>
-<item>
-<title><![CDATA[ Dramatyczny wypadek pod Piotrkowem. Motocyklista trafił do szpitala [ZDJĘCIA] ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/dramatyczny-wypadek-pod-piotrkowem-motocyklista-trafil-do-szpitala-zdjecia/nRYyBRAB4QBYlzAzv43y</link>
-<guid isPermaLink="false">6529380675cbfbfff0c35e6f0580566db1e836c6</guid>
-<pubDate>Thu, 12 Nov 2026 09:40:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/393b54e1-50ac-4679-8ed6-c5f97218efda" alt="miniatura"/></p><p>Do groźnego zdarzenia doszło w środę, 11 listopada, około godziny 23:50. Na DK12 w Poniatowie zderzyły się motocykl i samochód osobowy. Do akcji wkroczyły służby.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/393b54e1-50ac-4679-8ed6-c5f97218efda" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/393b54e1-50ac-4679-8ed6-c5f97218efda" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/393b54e1-50ac-4679-8ed6-c5f97218efda"/>
-</item>
-<item>
-<title><![CDATA[ Zapowiadają ogromne kolejki pod McDonald's. Zacznie się już jutro ]]></title>
-<link>https://trybunalski.pl/wiadomosci/zapowiadaja-ogromne-kolejki-pod-mcdonalds-zacznie-sie-juz-jutro/4sSOIPVyhC2lgANtiGXw</link>
-<guid isPermaLink="false">30bf7d93d8ed41226cd58394ef6716c7e00d014c</guid>
-<pubDate>Wed, 11 Nov 2026 21:47:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/48d013ea-0b87-42ad-95ed-3e50256d236d" alt="miniatura"/></p><p>To jedna z najbardziej wyczekiwanych premier w polskich restauracjach McDonald's. Już 12 listopada 2026 roku do menu powróci Burger Drwala, czyli sezonowa kanapka, która od lat cieszy się ogromnym zainteresowaniem klientów.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/48d013ea-0b87-42ad-95ed-3e50256d236d" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/48d013ea-0b87-42ad-95ed-3e50256d236d" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/48d013ea-0b87-42ad-95ed-3e50256d236d"/>
 </item>
 </channel></rss>
