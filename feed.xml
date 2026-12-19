@@ -6,8 +6,38 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:02:51 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:47:55 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Czy jutro jest niedziela handlowa? Jak 20 grudnia będą pracować Biedronka, Lidl, Dino i inne duże sieci? ]]></title>
+<link>https://trybunalski.pl/wiadomosci/czy-jutro-jest-niedziela-handlowa-jak-20-grudnia-beda-pracowac-biedronka-lidl-dino-i-inne-duze-sieci/Lelx2HXtww26jTFYJN2m</link>
+<guid isPermaLink="false">1b7d53d31d841ca6ae368450436675835c9f1f9b</guid>
+<pubDate>Sat, 19 Dec 2026 10:08:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/10bb0d97-f458-454b-958f-f892e947a677" alt="miniatura"/></p><p>Tegoroczny układ kalendarza sprawia, że klienci muszą szczególnie dobrze zaplanować przedświąteczne zakupy. Przed nami bowiem aż cztery dni z rzędu, podczas których zdecydowana większość dużych sklepów pozostanie zamknięta.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/10bb0d97-f458-454b-958f-f892e947a677" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/10bb0d97-f458-454b-958f-f892e947a677" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/10bb0d97-f458-454b-958f-f892e947a677"/>
+</item>
+<item>
+<title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
+<link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/AuODW16khWAyWEoD83f8</link>
+<guid isPermaLink="false">9f2f7f62e0eee467e835002b279e9ca328ad173b</guid>
+<pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/7510e41a-645b-4c4e-80ed-d1544dd061cd" alt="miniatura"/></p><p>Organizacja dużych imprez plenerowych z roku na rok staje się dla samorządów coraz poważniejszym obciążeniem budżetowym. Przekonała się o tym gmina Bełchatów, w której tegoroczne dożynki – zorganizowane w Domiechowicach – okazały się najdroższą edycją w ostatnich latach. Z danych udostępnionych przez Gminny Ośrodek Kultury oraz Centrum Sportu i Promocji wynika, że wydatki na wydarzenie wzrosły bli…</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/7510e41a-645b-4c4e-80ed-d1544dd061cd" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/7510e41a-645b-4c4e-80ed-d1544dd061cd" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/7510e41a-645b-4c4e-80ed-d1544dd061cd"/>
+</item>
+<item>
+<title><![CDATA[ Ten bazar w centrum Polski przyciąga kupców z całej Europy. Ludzie zjeżdżają się już przed 5:00 rano ]]></title>
+<link>https://trybunalski.pl/wiadomosci/ten-bazar-w-centrum-polski-przyciaga-kupcow-z-calej-europy-ludzie-zjezdzaja-sie-juz-przed-500-rano/VLPcZXgjvKNkraHag5SY</link>
+<guid isPermaLink="false">12893545e5188d7316fd1df37be6f2412468ad27</guid>
+<pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/3daec0c7-a619-440a-9736-4d4c4a5f422a" alt="miniatura"/></p><p>Handel na tym targowisku odbywa się w poniedziałki i piątki od 4.30 do 10.00. Kupujący znajdą tam głównie odzież dla całych rodzin, obuwie, galanterię i dodatki. Targowisko przyciąga tysiące kupców w każdy dzień handlowy.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/3daec0c7-a619-440a-9736-4d4c4a5f422a" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/3daec0c7-a619-440a-9736-4d4c4a5f422a" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/3daec0c7-a619-440a-9736-4d4c4a5f422a"/>
+</item>
 <item>
 <title><![CDATA[ Groźnie pod Piotrkowem. Na miejsce ruszyły służby ]]></title>
 <link>https://trybunalski.pl/wiadomosci/na-sygnale/groznie-pod-piotrkowem-na-miejsce-ruszyly-sluzby/qpWNHagjF4HIICavldoO</link>
@@ -2629,16 +2659,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
-<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
-</item>
-<item>
 <title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
 <link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
 <guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
@@ -2647,6 +2667,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
+</item>
+<item>
+<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
+<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
@@ -3593,7 +3623,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Ostatni weekend jarmarków bożonarodzeniowych w Łódzkiem.</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Czy 20 grudnia jest niedziela handlowa?</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3967,35 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65"/>
-</item>
-<item>
-<title><![CDATA[ Wielka gwiazda na Jarmarku! Właśnie to ogłosili– pod sceną szykują się tłumy ]]></title>
-<link>https://trybunalski.pl/wiadomosci/wielka-gwiazda-na-jarmarku-wlasnie-to-oglosili-pod-scena-szykuja-sie-tlumy/6vxqfYfNaPVLpNZfskEq</link>
-<guid isPermaLink="false">f1aad950376c40ab1d3a0da3d7e3528610c56bbe</guid>
-<pubDate>Fri, 13 Nov 2026 16:22:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/6615a02a-cc18-4122-af7d-d1674b1c7132" alt="miniatura"/></p><p>Już w weekend 5–6 grudnia 2026 roku powiat piotrkowski ponownie stanie się sercem świątecznej magii za sprawą wydarzenia „Światło nad Pilicą”. Impreza, która w ubiegłym roku przyciągnęła rekordową liczbę około 60 tysięcy osób, po raz kolejny zamieni historyczny kompleks w bajkową krainę pełną tysięcy świateł.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/6615a02a-cc18-4122-af7d-d1674b1c7132" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/6615a02a-cc18-4122-af7d-d1674b1c7132" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/6615a02a-cc18-4122-af7d-d1674b1c7132"/>
-</item>
-<item>
-<title><![CDATA[ Przełom na Zalewie Sulejowskim? Eksperci pokazali, co będzie dalej ]]></title>
-<link>https://trybunalski.pl/wiadomosci/przelom-na-zalewie-sulejowskim-eksperci-pokazali-co-bedzie-dalej/cozpQWZd8Cf26Z2pxEtO</link>
-<guid isPermaLink="false">11936dea24648181ba11e33f6bd924807ce4844c</guid>
-<pubDate>Fri, 13 Nov 2026 15:43:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/ba813735-7b00-43fe-b30b-d021fb26c74c" alt="miniatura"/></p><p>Zalew Sulejowski od ponad pół wieku przyciąga pokolenia mieszkańców regionu, ale w ostatnich miesiącach zamiast wakacyjnego raju przypomina wysychające rozlewisko. Choć lato już za nami, niski poziom wody w zbiorniku wciąż budzi niepokój, a zwykły jesienny deszcz nie wystarczy, by odwrócić tę sytuację. Wody Polskie wyjaśniają, jak susza hydrologiczna wpływa na rzeki i zbiorniki retencyjne.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/ba813735-7b00-43fe-b30b-d021fb26c74c" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/ba813735-7b00-43fe-b30b-d021fb26c74c" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/ba813735-7b00-43fe-b30b-d021fb26c74c"/>
-</item>
-<item>
-<title><![CDATA[ Seria kradzieży w Piotrkowie. 20-latek może posiedzieć nawet 5 lat ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/perfumy-za-6000-zl-ktore-nie-pachna-juz-wolnoscia/BlYJQrETSHIlOleJQbuz</link>
-<guid isPermaLink="false">b2788478451c682fba4845055bb3af6694a1d517</guid>
-<pubDate>Fri, 13 Nov 2026 15:37:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/318c7334-5cdb-47a5-b61a-e6d0809c8fb6" alt="miniatura"/></p><p>Do Komendy Miejskiej Policji w Piotrkowie Trybunalskim zgłosił się mężczyzna, który poinformował o serii kradzieży artykułów kosmetycznych w miejskich drogeriach. Z policyjnych ustaleń wynika, że przestępczy rajd trwał od 2 do 10 listopada 2026 roku. Złodziej działał regularnie, a jego łupem padły wyłącznie markowe perfumy.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/318c7334-5cdb-47a5-b61a-e6d0809c8fb6" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/318c7334-5cdb-47a5-b61a-e6d0809c8fb6" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/318c7334-5cdb-47a5-b61a-e6d0809c8fb6"/>
 </item>
 </channel></rss>
