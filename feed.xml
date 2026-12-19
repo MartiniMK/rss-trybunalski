@@ -6,8 +6,18 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:47:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:57:45 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Od stycznia 2027 r. rosną opłaty za puszki i butelki. Tak będą wyglądać nowe stawki ]]></title>
+<link>https://trybunalski.pl/wiadomosci/od-stycznia-2027-r-rosna-oplaty-za-puszki-i-butelki-tak-beda-wygladac-nowe-stawki/cVpWC5KKsgvD6yYgTt27</link>
+<guid isPermaLink="false">a7249ac575ba7f3c2ec94e84173dbce5d4b855ea</guid>
+<pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/7ce53c80-2125-46b7-b132-db3735bf8873" alt="miniatura"/></p><p>Aby odzyskać zapłaconą przy zakupie kaucję, trzeba przynieść puste opakowanie oznaczone symbolem systemu kaucyjnego do odpowiedniego punktu zbiórki. Klienci nie muszą przy tym pokazywać paragonu.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/7ce53c80-2125-46b7-b132-db3735bf8873" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/7ce53c80-2125-46b7-b132-db3735bf8873" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/7ce53c80-2125-46b7-b132-db3735bf8873"/>
+</item>
 <item>
 <title><![CDATA[ Czy jutro jest niedziela handlowa? Jak 20 grudnia będą pracować Biedronka, Lidl, Dino i inne duże sieci? ]]></title>
 <link>https://trybunalski.pl/wiadomosci/czy-jutro-jest-niedziela-handlowa-jak-20-grudnia-beda-pracowac-biedronka-lidl-dino-i-inne-duze-sieci/Lelx2HXtww26jTFYJN2m</link>
@@ -799,16 +809,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/9808a814-fec5-4c76-a87d-87b01209803f"/>
 </item>
 <item>
-<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
-<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
-<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
-<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
-</item>
-<item>
 <title><![CDATA[ Miejska jednostka w Piotrkowie szuka pracownika. Można zarobić 6500 zł plus dodatek ]]></title>
 <link>https://trybunalski.pl/wiadomosci/miejska-jednostka-w-piotrkowie-szuka-pracownika-mozna-zarobic-6500-zl-plus-dodatek/Bi3H5Lw0MS8YGwWtPqra</link>
 <guid isPermaLink="false">5cd4918ef0d1fdfcf1c3b4c45d99bb51e1eca680</guid>
@@ -817,6 +817,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f"/>
+</item>
+<item>
+<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
+<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
+<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
 </item>
 <item>
 <title><![CDATA[ Nietypowa nieruchomość na sprzedaż w Piotrkowie. PKP chce za nią 100 tys. zł ]]></title>
@@ -2659,16 +2669,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
-<link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
-<guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" alt="miniatura"/></p><p>Zatkane rury, uszkodzone urządzenia i konieczność przeprowadzania kosztownych napraw. Z takimi problemami musi mierzyć się Przedsiębiorstwo Komunalne w Moszczenicy. Jak wynika z opublikowanego przez spółkę komunikatu, do poważnych awarii sieci kanalizacyjnej przyczyniają się sami użytkownicy.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
-</item>
-<item>
 <title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
 <link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
 <guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
@@ -2677,6 +2677,16 @@
 <enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
+</item>
+<item>
+<title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
+<link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
+<guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" alt="miniatura"/></p><p>Zatkane rury, uszkodzone urządzenia i konieczność przeprowadzania kosztownych napraw. Z takimi problemami musi mierzyć się Przedsiębiorstwo Komunalne w Moszczenicy. Jak wynika z opublikowanego przez spółkę komunikatu, do poważnych awarii sieci kanalizacyjnej przyczyniają się sami użytkownicy.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
@@ -3623,7 +3633,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Czy 20 grudnia jest niedziela handlowa?</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Od stycznia 2027 r. rosną opłaty za puszki i butelki.</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3987,15 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/732ce42a-8438-451b-92cf-440ae7364436" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/732ce42a-8438-451b-92cf-440ae7364436" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/732ce42a-8438-451b-92cf-440ae7364436"/>
-</item>
-<item>
-<title><![CDATA[ Poważny wypadek w powiecie piotrkowskim. Samochód potrącił rowerzystę, na miejsce ruszył LPR ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/powazny-wypadek-w-powiecie-piotrkowskim-samochod-potracil-rowerzyste-na-miejsce-ruszyl-lpr/1ULkAzgz4A4gwFqDcCbD</link>
-<guid isPermaLink="false">b707652d35937b12e64986a9e3372b56499c1c92</guid>
-<pubDate>Fri, 13 Nov 2026 17:41:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65" alt="miniatura"/></p><p>Do wypadku doszło w piątek, 13 listopada około godziny 16:25 na 19. kilometrze drogi wojewódzkiej nr 742 w gminie Ręczno. Zderzyły się tam samochód osobowy oraz rowerzysta.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/c76ba558-e4a5-4044-bd9b-938ac7a41f65"/>
 </item>
 </channel></rss>
