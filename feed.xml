@@ -6,8 +6,18 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sun, 20 Dec 2026 23:30:32 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 05:19:54 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Niezwykłe widowisko w naszym mieście. Amerykańskie ciężarówki przyciągnęły tłumy mieszkańców [ZDJĘCIA] ]]></title>
+<link>https://trybunalski.pl/wiadomosci/niezwykle-widowisko-w-naszym-miescie-amerykanskie-ciezarowki-przyciagnely-tlumy-mieszkancow-zdjecia/E3NIJ2YrHlzJZ1AClaxE</link>
+<guid isPermaLink="false">0cd86d12ed6946256eb4e0c993839dac1e667c1d</guid>
+<pubDate>Mon, 21 Dec 2026 00:40:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/143cfcf2-6e0e-43bf-8d21-4763cca3156b" alt="miniatura"/></p><p>W niedzielę, 20 grudnia przy ul. Targowej w Piotrkowie Trybunalskim odbyło się świąteczne widowisko zorganizowane przez firmę Trans-Plus. Choć przyjazd czterech monumentalnych pojazdów planowano między godziną 18:30 a 19:00, kolumna dotarła na miejsce z około godzinnym opóźnieniem. Nie zniechęciło to jednak zgromadzonych, którzy cierpliwie czekali na wjazd rozświetlonych maszyn.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/143cfcf2-6e0e-43bf-8d21-4763cca3156b" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/143cfcf2-6e0e-43bf-8d21-4763cca3156b" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/143cfcf2-6e0e-43bf-8d21-4763cca3156b"/>
+</item>
 <item>
 <title><![CDATA[ Groźna bakteria wykryta w żywności. GIS wydał pilny komunikat ]]></title>
 <link>https://trybunalski.pl/wiadomosci/grozna-bakteria-wykryta-w-zywnosci-gis-wydal-pilny-komunikat/j0gNIDiI7faLfXK5LPsw</link>
@@ -2529,16 +2539,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/1f9246ab-55b2-47f4-8d2f-d0b248a3ccf0"/>
 </item>
 <item>
-<title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
-<link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
-<guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" alt="miniatura"/></p><p>Organizacja dużych imprez plenerowych z roku na rok staje się dla samorządów coraz poważniejszym obciążeniem budżetowym. Przekonała się o tym gmina Bełchatów, w której tegoroczne dożynki – zorganizowane w Domiechowicach – okazały się najdroższą edycją w ostatnich latach. Z danych udostępnionych przez Gminny Ośrodek Kultury oraz Centrum Sportu i Promocji wynika, że wydatki na wydarzenie wzrosły bli…</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
-</item>
-<item>
 <title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
 <link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
 <guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
@@ -2547,6 +2547,16 @@
 <enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
+</item>
+<item>
+<title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
+<link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
+<guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" alt="miniatura"/></p><p>Organizacja dużych imprez plenerowych z roku na rok staje się dla samorządów coraz poważniejszym obciążeniem budżetowym. Przekonała się o tym gmina Bełchatów, w której tegoroczne dożynki – zorganizowane w Domiechowicach – okazały się najdroższą edycją w ostatnich latach. Z danych udostępnionych przez Gminny Ośrodek Kultury oraz Centrum Sportu i Promocji wynika, że wydatki na wydarzenie wzrosły bli…</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
 </item>
 <item>
 <title><![CDATA[ Stopnie alarmowe w woj. łódzkim i całej Polsce. Premier podjął decyzję, służby apelują do mieszkańców ]]></title>
@@ -3693,7 +3703,7 @@
 <link>https://trybunalski.pl/wiadomosci/pojechal-z-zelowa-do-piotrkowa-i-przepadl-policja-szuka-zaginionego/QmiZVFhqoA0ZhwCsSmBh</link>
 <guid isPermaLink="false">af82cc8382ef05743401832ab5523fe1dd087d76</guid>
 <pubDate>Wed, 18 Nov 2026 09:45:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Groźna bakteria wykryta w żywności.</p> ]]></description>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" alt="miniatura"/></p><p>Niezwykłe widowisko w naszym mieście.</p> ]]></description>
 <enclosure url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ddzelow/articles/image/ff90cb30-e845-4695-8e4a-14de15c4da69"/>
@@ -3987,15 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/ec6a54c9-acf0-4ebe-bae6-008e55e49cfc" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/ec6a54c9-acf0-4ebe-bae6-008e55e49cfc" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/ec6a54c9-acf0-4ebe-bae6-008e55e49cfc"/>
-</item>
-<item>
-<title><![CDATA[ 800 plus za wychowanie dorosłych dzieci. Zapadła decyzja w sprawie pieniędzy dla seniorów ]]></title>
-<link>https://trybunalski.pl/wiadomosci/800-plus-za-wychowanie-doroslych-dzieci-zapadla-decyzja-w-sprawie-pieniedzy-dla-seniorow/WrQXDQjA2rua5esH5hz0</link>
-<guid isPermaLink="false">a05e254219fc8e2ffc9f5a3676dd1308a261a2d4</guid>
-<pubDate>Sat, 14 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/e69bbb8b-fdca-43da-94b7-999e60e4131a" alt="miniatura"/></p><p>Autor petycji skierowanej do Senatu z 18 maja 2025 roku przekonywał parlamentarzystów, że seniorzy wychowujący dorosłych obywateli również powinni być objęci państwową pomocą finansową. Wnioskodawca argumentował, że osoby, które wychowały dzisiejszych pracowników oraz podatników w Polsce, zasługują na wsparcie ze strony państwa. Propozycja zakładała zmianę ustawy o pomocy państwa w wychowywaniu dz…</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/e69bbb8b-fdca-43da-94b7-999e60e4131a" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/e69bbb8b-fdca-43da-94b7-999e60e4131a" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/e69bbb8b-fdca-43da-94b7-999e60e4131a"/>
 </item>
 </channel></rss>
