@@ -6,8 +6,18 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Fri, 25 Dec 2026 03:09:51 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:25:22 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Dziś w TVP film stworzony przez Bełchatowiankę. To idealny seans na święta ]]></title>
+<link>https://trybunalski.pl/wiadomosci/dzis-w-tvp-film-stworzony-przez-belchatowianke-to-idealny-seans-na-swieta/HxTDa0kqnPiQRcoJsy5b</link>
+<guid isPermaLink="false">a4a24eb67e89079865740ef73e564482777bb229</guid>
+<pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/62de4f2b-c612-4624-ad19-34360a667149" alt="miniatura"/></p><p>Dzisiejszy świąteczny wieczór przed telewizorem może mieć dla Bełchatowian wyjątkowy charakter. W ogólnopolskiej telewizji pojawi się bożonarodzeniowa opowieść naszpikowana znanymi nazwiskami, za której powstaniem kryje się silny lokalny akcent. Mowa o filmie „Piernikowe serce”, którego producentką jest pochodząca z Bełchatowa Kasia Staszczyk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/62de4f2b-c612-4624-ad19-34360a667149" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/belchatow/articles/image/62de4f2b-c612-4624-ad19-34360a667149" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/62de4f2b-c612-4624-ad19-34360a667149"/>
+</item>
 <item>
 <title><![CDATA[ Nie karp i nie pierogi. Takie potrawy dawniej jedzono w Wigilię w województwie łódzkim ]]></title>
 <link>https://trybunalski.pl/wiadomosci/nie-karp-i-nie-pierogi-takie-potrawy-dawniej-jedzono-w-wigilie-w-wojewodztwie-lodzkim/AnCC4dVAN1AGkjY6hDMY</link>
@@ -1249,16 +1259,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/9808a814-fec5-4c76-a87d-87b01209803f"/>
 </item>
 <item>
-<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
-<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
-<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
-<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
-</item>
-<item>
 <title><![CDATA[ Miejska jednostka w Piotrkowie szuka pracownika. Można zarobić 6500 zł plus dodatek ]]></title>
 <link>https://trybunalski.pl/wiadomosci/miejska-jednostka-w-piotrkowie-szuka-pracownika-mozna-zarobic-6500-zl-plus-dodatek/Bi3H5Lw0MS8YGwWtPqra</link>
 <guid isPermaLink="false">5cd4918ef0d1fdfcf1c3b4c45d99bb51e1eca680</guid>
@@ -1267,6 +1267,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f"/>
+</item>
+<item>
+<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
+<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
+<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
 </item>
 <item>
 <title><![CDATA[ Nietypowa nieruchomość na sprzedaż w Piotrkowie. PKP chce za nią 100 tys. zł ]]></title>
@@ -3109,16 +3119,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
-<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
-</item>
-<item>
 <title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
 <link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
 <guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
@@ -3127,6 +3127,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
+</item>
+<item>
+<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
+<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
@@ -3987,15 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/02a8c2d8-a653-4fcf-8d53-036d4166bda7" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/02a8c2d8-a653-4fcf-8d53-036d4166bda7" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/02a8c2d8-a653-4fcf-8d53-036d4166bda7"/>
-</item>
-<item>
-<title><![CDATA[ Awaria wodociągu w Sulejowie. Mieszkańcy bez wody ]]></title>
-<link>https://trybunalski.pl/wiadomosci/awaria-wodociagu-w-sulejowie-mieszkancy-bez-wody/saQk7fQHaWC6FkCzRp6x</link>
-<guid isPermaLink="false">0b3a2829715ae3d87b172771c4f3dc99850b64aa</guid>
-<pubDate>Thu, 19 Nov 2026 10:06:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/d1f157a1-d053-4018-a913-48903e0306eb" alt="miniatura"/></p><p>Jak poinformował Urząd Miejski w Sulejowie, pracownicy Miejskiego Zarządu Komunalnego prowadzą prace związane z usuwaniem awarii magistrali wodociągowej w obrębie ulicy Koneckiej .</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/d1f157a1-d053-4018-a913-48903e0306eb" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/d1f157a1-d053-4018-a913-48903e0306eb" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/d1f157a1-d053-4018-a913-48903e0306eb"/>
 </item>
 </channel></rss>
