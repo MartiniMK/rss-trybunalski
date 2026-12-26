@@ -6,7 +6,7 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Fri, 25 Dec 2026 22:53:46 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:03:48 +0000</lastBuildDate>
 <ttl>60</ttl>
 <item>
 <title><![CDATA[ Kiedyś to były święta! Łza się w oku kręci. Boże Narodzenie na archiwalnych fotografiach [ZDJĘCIA] ]]></title>
@@ -1299,16 +1299,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/9808a814-fec5-4c76-a87d-87b01209803f"/>
 </item>
 <item>
-<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
-<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
-<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
-<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
-</item>
-<item>
 <title><![CDATA[ Miejska jednostka w Piotrkowie szuka pracownika. Można zarobić 6500 zł plus dodatek ]]></title>
 <link>https://trybunalski.pl/wiadomosci/miejska-jednostka-w-piotrkowie-szuka-pracownika-mozna-zarobic-6500-zl-plus-dodatek/Bi3H5Lw0MS8YGwWtPqra</link>
 <guid isPermaLink="false">5cd4918ef0d1fdfcf1c3b4c45d99bb51e1eca680</guid>
@@ -1317,6 +1307,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f"/>
+</item>
+<item>
+<title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
+<link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
+<guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" alt="miniatura"/></p><p>Jeszcze w 2010 roku podstawowy zespół Straży Miejskiej w Piotrkowie Trybunalskim liczył 25 funkcjonariuszy. W 2018 roku było ich już 17, a obecnie jest zaledwie 10. W ciągu 16 lat liczebność zespołu zmniejszyła się więc aż o 60 procent.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
 </item>
 <item>
 <title><![CDATA[ Nietypowa nieruchomość na sprzedaż w Piotrkowie. PKP chce za nią 100 tys. zł ]]></title>
@@ -2959,16 +2959,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/1f9246ab-55b2-47f4-8d2f-d0b248a3ccf0"/>
 </item>
 <item>
-<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
-<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
-<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
-</item>
-<item>
 <title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
 <link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
 <guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
@@ -2977,6 +2967,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
+</item>
+<item>
+<title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
+<link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
+<guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" alt="miniatura"/></p><p>Przyszłoroczna kwalifikacja wojskowa ma objąć około 245 tys. osób. Przed komisjami będą musieli stawić się nie tylko mężczyźni, ale również kobiety posiadające umiejętności i kwalifikacje przydatne Siłom Zbrojnym RP.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
 </item>
 <item>
 <title><![CDATA[ Stopnie alarmowe w woj. łódzkim i całej Polsce. Premier podjął decyzję, służby apelują do mieszkańców ]]></title>
@@ -3159,16 +3159,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
-<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
-</item>
-<item>
 <title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
 <link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
 <guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
@@ -3177,6 +3167,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
+</item>
+<item>
+<title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
+<guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" alt="miniatura"/></p><p>Przyjęte w czwartek, 26 listopada 2026 roku na lotnisku w Łasku f-35 "Husarz" to kolejne egzemplarze samolotów zamówionych dla Polski wyprodukowanych we Włoszech. Nasze F-35 o numerach 3519 i 3520 wylądowały w 32. Bazie Lotnictwa Taktycznego w Łasku. Razem z maszynami, które wcześniej dotarły do Polski stacjonuje tu już 12 sztuk.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
