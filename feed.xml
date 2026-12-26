@@ -6,8 +6,18 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:03:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:52:49 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Rzucanie butem, loteria za miliony i 12 potraw. Tak Europa świętuje Boże Narodzenie ]]></title>
+<link>https://trybunalski.pl/wiadomosci/rzucanie-butem-loteria-za-miliony-i-12-potraw-tak-europa-swietuje-boze-narodzenie/7h72oL4N9pv8DyH04vnn</link>
+<guid isPermaLink="false">667b5666e2078a8d33883427168fbe1c944392db</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/2c562f94-08fc-4da6-9f4b-647c9dd3ed08" alt="miniatura"/></p><p>Polskie tradycje bożonarodzeniowe należą do najbardziej rozbudowanych na kontynencie. 24 grudnia obowiązuje post, a wieczorem rodziny zasiadają do uroczystej wieczerzy złożonej z 12 potraw – ich liczba symbolizuje 12 apostołów. Na stole pojawiają się m.in. barszcz czerwony z uszkami, pierogi, kapusta z grzybami oraz karp.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/2c562f94-08fc-4da6-9f4b-647c9dd3ed08" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/2c562f94-08fc-4da6-9f4b-647c9dd3ed08" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/2c562f94-08fc-4da6-9f4b-647c9dd3ed08"/>
+</item>
 <item>
 <title><![CDATA[ Kiedyś to były święta! Łza się w oku kręci. Boże Narodzenie na archiwalnych fotografiach [ZDJĘCIA] ]]></title>
 <link>https://trybunalski.pl/wiadomosci/historia/kiedys-to-byly-swieta-boze-narodzenie-na-archiwalnych-fotografiach/KiiYSb8fXrTFx7SKQiL8</link>
@@ -1299,16 +1309,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/9808a814-fec5-4c76-a87d-87b01209803f"/>
 </item>
 <item>
-<title><![CDATA[ Miejska jednostka w Piotrkowie szuka pracownika. Można zarobić 6500 zł plus dodatek ]]></title>
-<link>https://trybunalski.pl/wiadomosci/miejska-jednostka-w-piotrkowie-szuka-pracownika-mozna-zarobic-6500-zl-plus-dodatek/Bi3H5Lw0MS8YGwWtPqra</link>
-<guid isPermaLink="false">5cd4918ef0d1fdfcf1c3b4c45d99bb51e1eca680</guid>
-<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" alt="miniatura"/></p><p>Zarząd Dróg i Utrzymania Miasta w Piotrkowie Trybunalskim poszukuje osoby na stanowisko podinspektora w Dziale Utrzymania Obiektów Drogowych i Inżynierii Ruchu.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f"/>
-</item>
-<item>
 <title><![CDATA[ Jeden funkcjonariusz i 50 kamer. Tak pracuje Straż Miejska w Piotrkowie ]]></title>
 <link>https://trybunalski.pl/wiadomosci/jeden-funkcjonariusz-i-50-kamer-tak-pracuje-straz-miejska-w-piotrkowie/h7owJCNHXPJbFMVmlpDv</link>
 <guid isPermaLink="false">48fd61d9ffac8fd379db4987f8e8e1148031dadc</guid>
@@ -1317,6 +1317,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f6cc2f53-a6fe-4cdb-8e69-2e93fbcbd23d"/>
+</item>
+<item>
+<title><![CDATA[ Miejska jednostka w Piotrkowie szuka pracownika. Można zarobić 6500 zł plus dodatek ]]></title>
+<link>https://trybunalski.pl/wiadomosci/miejska-jednostka-w-piotrkowie-szuka-pracownika-mozna-zarobic-6500-zl-plus-dodatek/Bi3H5Lw0MS8YGwWtPqra</link>
+<guid isPermaLink="false">5cd4918ef0d1fdfcf1c3b4c45d99bb51e1eca680</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" alt="miniatura"/></p><p>Zarząd Dróg i Utrzymania Miasta w Piotrkowie Trybunalskim poszukuje osoby na stanowisko podinspektora w Dziale Utrzymania Obiektów Drogowych i Inżynierii Ruchu.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/89a93b1e-baf9-4c3f-9d83-ae276c72c04f"/>
 </item>
 <item>
 <title><![CDATA[ Nietypowa nieruchomość na sprzedaż w Piotrkowie. PKP chce za nią 100 tys. zł ]]></title>
@@ -3987,15 +3997,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/7559af10-75ec-4994-8f39-3f4ec022e1d5" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/7559af10-75ec-4994-8f39-3f4ec022e1d5" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/7559af10-75ec-4994-8f39-3f4ec022e1d5"/>
-</item>
-<item>
-<title><![CDATA[ Ciężarówka uderzyła w bariery na A1. Ogromne utrudnienia ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/ciezarowka-uderzyla-w-bariery-na-a1-ogromne-utrudnienia/znM24EdJRWI00KFmOQ6o</link>
-<guid isPermaLink="false">b9cac64393656493169d2f186796e9d9741f0f59</guid>
-<pubDate>Thu, 19 Nov 2026 10:51:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/55153405-7427-40aa-8595-9c5bcdabd209" alt="miniatura"/></p><p>Do zdarzenia doszło na wysokości około 350. kilometra autostrady A1, w rejonie miejscowości Twardosławice, na jezdni w kierunku Łodzi.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/55153405-7427-40aa-8595-9c5bcdabd209" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/55153405-7427-40aa-8595-9c5bcdabd209" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/55153405-7427-40aa-8595-9c5bcdabd209"/>
 </item>
 </channel></rss>
