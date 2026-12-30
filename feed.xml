@@ -6,7 +6,7 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Tue, 29 Dec 2026 23:35:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 06:07:52 +0000</lastBuildDate>
 <ttl>60</ttl>
 <item>
 <title><![CDATA[ Piotrkowianin ominie wielki turniej! Australian Open 2027 bez Kamila Majchrzaka ]]></title>
@@ -149,16 +149,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/1ec8985b-385f-4691-ad02-8cc3e642daa9"/>
 </item>
 <item>
-<title><![CDATA[ Duże zmiany w feriach dla woj. łódzkiego. MEN wprowadza na 2027 rok inny system ]]></title>
-<link>https://trybunalski.pl/wiadomosci/duze-zmiany-w-feriach-dla-woj-lodzkiego-men-wprowadza-na-2027-rok-inny-system/bp1wHKDEd8s7vKzOU9Dy</link>
-<guid isPermaLink="false">9663256bed852e899f0adf5b72e8731288389269</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" alt="miniatura"/></p><p>Jeszcze kilka lat temu ferie zimowe w Polsce odbywały się w czterech turach, a poszczególne terminy częściowo się pokrywały.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3"/>
-</item>
-<item>
 <title><![CDATA[ Dawna wieś Byki w opowiadaniu Agnieszki Kulbat. Żywia wraca w „Dziadach” ]]></title>
 <link>https://trybunalski.pl/wiadomosci/dawna-wies-byki-w-opowiadaniu-agnieszki-kulbat-zywia-wraca-w-dziadach/fLMWaPo1LSdKwpQZVvbm</link>
 <guid isPermaLink="false">f7235fb9a98227f60d58217fcd0d5c70f38a1127</guid>
@@ -167,6 +157,16 @@
 <enclosure url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426"/>
+</item>
+<item>
+<title><![CDATA[ Duże zmiany w feriach dla woj. łódzkiego. MEN wprowadza na 2027 rok inny system ]]></title>
+<link>https://trybunalski.pl/wiadomosci/duze-zmiany-w-feriach-dla-woj-lodzkiego-men-wprowadza-na-2027-rok-inny-system/bp1wHKDEd8s7vKzOU9Dy</link>
+<guid isPermaLink="false">9663256bed852e899f0adf5b72e8731288389269</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" alt="miniatura"/></p><p>Jeszcze kilka lat temu ferie zimowe w Polsce odbywały się w czterech turach, a poszczególne terminy częściowo się pokrywały.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3"/>
 </item>
 <item>
 <title><![CDATA[ Ludzie z całego świata zjeżdżają do woj. łódzkiego. Rusza ogromne wydarzenie ]]></title>
