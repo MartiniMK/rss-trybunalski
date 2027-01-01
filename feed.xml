@@ -6,8 +6,38 @@
 <description>Automatyczny RSS z kategorii Wiadomości portalu Trybunalski.pl.</description>
 <atom:link rel="self" type="application/rss+xml" href="https://MartiniMK.github.io/rss-trybunalski/feed.xml?v=4"/>
 <language>pl-PL</language>
-<lastBuildDate>Fri, 01 Jan 2027 06:37:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:54:24 +0000</lastBuildDate>
 <ttl>60</ttl>
+<item>
+<title><![CDATA[ Czy 3 stycznia jest niedziela handlowa? W tych sklepach zrobimy zakupy ]]></title>
+<link>https://trybunalski.pl/wiadomosci/czy-3-stycznia-jest-niedziela-handlowa-w-tych-sklepach-zrobimy-zakupy/EkcCoNn69laC3Zr5rid4</link>
+<guid isPermaLink="false">576e12f90d5831172891e7267d6ad7138c4de360</guid>
+<pubDate>Fri, 01 Jan 2027 12:45:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/ezdunska/articles/image/329d0fad-6ddd-4e4e-bb7d-90ece855d0be" alt="miniatura"/></p><p>Początek nowego roku przynosi sporo zmian w funkcjonowaniu sklepów. Wszystko za sprawą przypadających w krótkim odstępie czasu dwóch świąt ustawowo wolnych od pracy oraz niedziel, w które obowiązują ograniczenia w handlu. W piątek, 1 stycznia, zdecydowana większość sklepów pozostanie zamknięta. W sobotę, 2 stycznia, markety ponownie przyjmą klientów. Co jednak z kolejnym dniem?</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/329d0fad-6ddd-4e4e-bb7d-90ece855d0be" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/ezdunska/articles/image/329d0fad-6ddd-4e4e-bb7d-90ece855d0be" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/329d0fad-6ddd-4e4e-bb7d-90ece855d0be"/>
+</item>
+<item>
+<title><![CDATA[ Ile Skolim bierze za minutę koncertu? Znamy ogromną stawkę "króla latino" ]]></title>
+<link>https://trybunalski.pl/wiadomosci/ile-skolim-bierze-za-minute-koncertu-znamy-ogromna-stawke-krola-latino/BXskICHx0Pl6ClQe2CaB</link>
+<guid isPermaLink="false">cb66bccee2987d482ca6561d1e3c913e422da6ce</guid>
+<pubDate>Fri, 01 Jan 2027 10:52:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/3fd303cc-bd91-4ad4-9cf9-4fc1dc882ab3" alt="miniatura"/></p><p>Konrad Skolimowski, znany jako Skolim, przyznawał w wywiadach, że sprzedaż perfum potrafi przynosić mu większe dochody niż występy muzyczne. Wokalista podkreślał też, że pieniądze z koncertów trafiają do wspólnej puli, z której rozliczani są jego współpracownicy.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/3fd303cc-bd91-4ad4-9cf9-4fc1dc882ab3" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/3fd303cc-bd91-4ad4-9cf9-4fc1dc882ab3" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/3fd303cc-bd91-4ad4-9cf9-4fc1dc882ab3"/>
+</item>
+<item>
+<title><![CDATA[ Zimowy spacer w Łódzkiem. 4 kierunki na krótki wypad i dłuższą trasę ]]></title>
+<link>https://trybunalski.pl/wiadomosci/zimowy-spacer-w-lodzkiem-4-kierunki-na-krotki-wypad-i-dluzsza-trase/ZnqxMxCz2ILvarCDXrq8</link>
+<guid isPermaLink="false">7f3010de132233b61c3fe1caafa59a3f9157dce0</guid>
+<pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/111a9f5b-260b-4627-8d97-1eae5da95c46" alt="miniatura"/></p><p>Na zimowy spacer nie trzeba planować długiej wyprawy. W Łódzkiem są zarówno krótkie trasy na rodzinne popołudnie, jak i leśne szlaki dla osób, które wolą spędzić na świeżym powietrzu kilka godzin. Dokąd się wybrać?</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/111a9f5b-260b-4627-8d97-1eae5da95c46" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/111a9f5b-260b-4627-8d97-1eae5da95c46" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/111a9f5b-260b-4627-8d97-1eae5da95c46"/>
+</item>
 <item>
 <title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert. Wiemy, jaki rachunek wystawiła królowa polskiej sceny ]]></title>
 <link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-wiemy-jaki-rachunek-wystawila-krolowa-polskiej-sceny/vHsSFLBz1POMHrAC46yt</link>
@@ -17,16 +47,6 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/a6d07f09-4368-4244-8387-4433c21caca5" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/a6d07f09-4368-4244-8387-4433c21caca5" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/a6d07f09-4368-4244-8387-4433c21caca5"/>
-</item>
-<item>
-<title><![CDATA[ Mądre i wyjątkowe życzenia na 2027 rok. Gotowe do wysłania na SMS i Messenger ]]></title>
-<link>https://trybunalski.pl/wiadomosci/madre-i-wyjatkowe-zyczenia-na-2027-rok-gotowe-do-wyslania-na-sms-i-messenger/dvRZzKjCi0dQratgjaEX</link>
-<guid isPermaLink="false">78b1cec893a50f4c7b157d2a37306e06d4c78d14</guid>
-<pubDate>Thu, 31 Dec 2026 23:35:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/0d6480f5-68ae-4200-9733-db82ae0d7141" alt="miniatura"/></p><p>Przełom grudnia i stycznia to szczególny moment. Żegnamy kolejny rok, wspominamy najważniejsze wydarzenia ostatnich miesięcy i z nadzieją patrzymy w przyszłość. Dla jednych był to czas sukcesów i spełnionych marzeń, dla innych okres pełen wyzwań i trudnych doświadczeń.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/0d6480f5-68ae-4200-9733-db82ae0d7141" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/0d6480f5-68ae-4200-9733-db82ae0d7141" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/0d6480f5-68ae-4200-9733-db82ae0d7141"/>
 </item>
 <item>
 <title><![CDATA[ Czy w sobotę 2 stycznia sklepy będą otwarte? Jak będą pracować Biedronka, Lidl i Dino po Nowym Roku ]]></title>
@@ -99,16 +119,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/f99c05d2-fd4b-4745-97ce-68b35a8ef797"/>
 </item>
 <item>
-<title><![CDATA[ Polska komedia podbija Netflixa. Kręcili ją na w naszym województwie ]]></title>
-<link>https://trybunalski.pl/wiadomosci/polska-komedia-podbija-netflixa-krecili-ja-na-w-naszym-wojewodztwie/2gl05CxGsZx9jToaSY80</link>
-<guid isPermaLink="false">6dd1086b88c9b53dae4cb5be58f5cab1c4afac16</guid>
-<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" alt="miniatura"/></p><p>Magdalena Nieć wyreżyserowała komedię romantyczną "Przepis na święta", która zajęła drugie miejsce w zestawieniu TOP 10 filmów na platformie Netflix. Widzowie chętnie wybierają tę produkcję. Reżyserka wcześniej nakręciła między innymi dwie części "O psie, który jeździł koleją" oraz "Detektywa Bruno".</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e"/>
-</item>
-<item>
 <title><![CDATA[ ZUS podniesie wypłaty już od stycznia. Kto dostanie dodatkowe 200 zł miesięcznie? ]]></title>
 <link>https://trybunalski.pl/wiadomosci/zus-podniesie-wyplaty-juz-od-stycznia-kto-dostanie-dodatkowe-200-zl-miesiecznie/q8X9JEpuzpPfudlxRLTs</link>
 <guid isPermaLink="false">6df714c27e3b7600be86279e5ac18e6f9a319911</guid>
@@ -117,6 +127,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/a7afc942-5cad-41c4-aa35-a1d2398f8a15" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/a7afc942-5cad-41c4-aa35-a1d2398f8a15" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/a7afc942-5cad-41c4-aa35-a1d2398f8a15"/>
+</item>
+<item>
+<title><![CDATA[ Polska komedia podbija Netflixa. Kręcili ją na w naszym województwie ]]></title>
+<link>https://trybunalski.pl/wiadomosci/polska-komedia-podbija-netflixa-krecili-ja-na-w-naszym-wojewodztwie/2gl05CxGsZx9jToaSY80</link>
+<guid isPermaLink="false">6dd1086b88c9b53dae4cb5be58f5cab1c4afac16</guid>
+<pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" alt="miniatura"/></p><p>Magdalena Nieć wyreżyserowała komedię romantyczną "Przepis na święta", która zajęła drugie miejsce w zestawieniu TOP 10 filmów na platformie Netflix. Widzowie chętnie wybierają tę produkcję. Reżyserka wcześniej nakręciła między innymi dwie części "O psie, który jeździł koleją" oraz "Detektywa Bruno".</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/52b1884b-21d7-4055-a665-9c1a2c20868e"/>
 </item>
 <item>
 <title><![CDATA[ Gdzie na Sylwestra 2026/2027 w woj. łódzkim? Shazza i Cliver wystąpią za darmo! ]]></title>
@@ -469,16 +489,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/1ec8985b-385f-4691-ad02-8cc3e642daa9"/>
 </item>
 <item>
-<title><![CDATA[ Dawna wieś Byki w opowiadaniu Agnieszki Kulbat. Żywia wraca w „Dziadach” ]]></title>
-<link>https://trybunalski.pl/wiadomosci/dawna-wies-byki-w-opowiadaniu-agnieszki-kulbat-zywia-wraca-w-dziadach/fLMWaPo1LSdKwpQZVvbm</link>
-<guid isPermaLink="false">f7235fb9a98227f60d58217fcd0d5c70f38a1127</guid>
-<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" alt="miniatura"/></p><p>W antologii „Dziady”, która miała premierę jesienią tego roku, ukazało się opowiadanie Agnieszki Kulbat „Gdzie ogień, tam i dym…”. Jego akcja rozgrywa się w dawnej wsi Byki , obecnie części Piotrkowa Trybunalskiego. Zbiór liczy kilkanaście tekstów, z których każdy przedstawia inne oblicze słowiańskiego świata. Jednym z autorów jest Graham Masterton.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426"/>
-</item>
-<item>
 <title><![CDATA[ Duże zmiany w feriach dla woj. łódzkiego. MEN wprowadza na 2027 rok inny system ]]></title>
 <link>https://trybunalski.pl/wiadomosci/duze-zmiany-w-feriach-dla-woj-lodzkiego-men-wprowadza-na-2027-rok-inny-system/bp1wHKDEd8s7vKzOU9Dy</link>
 <guid isPermaLink="false">9663256bed852e899f0adf5b72e8731288389269</guid>
@@ -487,6 +497,16 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/5ff2527b-df2b-4c2b-ab0c-40a82d058fd3"/>
+</item>
+<item>
+<title><![CDATA[ Dawna wieś Byki w opowiadaniu Agnieszki Kulbat. Żywia wraca w „Dziadach” ]]></title>
+<link>https://trybunalski.pl/wiadomosci/dawna-wies-byki-w-opowiadaniu-agnieszki-kulbat-zywia-wraca-w-dziadach/fLMWaPo1LSdKwpQZVvbm</link>
+<guid isPermaLink="false">f7235fb9a98227f60d58217fcd0d5c70f38a1127</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" alt="miniatura"/></p><p>W antologii „Dziady”, która miała premierę jesienią tego roku, ukazało się opowiadanie Agnieszki Kulbat „Gdzie ogień, tam i dym…”. Jego akcja rozgrywa się w dawnej wsi Byki , obecnie części Piotrkowa Trybunalskiego. Zbiór liczy kilkanaście tekstów, z których każdy przedstawia inne oblicze słowiańskiego świata. Jednym z autorów jest Graham Masterton.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/11/articles/image/23c481ed-95be-4e34-8fe7-4b3f88097426"/>
 </item>
 <item>
 <title><![CDATA[ Ludzie z całego świata zjeżdżają do woj. łódzkiego. Rusza ogromne wydarzenie ]]></title>
@@ -3569,16 +3589,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/1f9246ab-55b2-47f4-8d2f-d0b248a3ccf0"/>
 </item>
 <item>
-<title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
-<link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
-<guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" alt="miniatura"/></p><p>Organizacja dużych imprez plenerowych z roku na rok staje się dla samorządów coraz poważniejszym obciążeniem budżetowym. Przekonała się o tym gmina Bełchatów, w której tegoroczne dożynki – zorganizowane w Domiechowicach – okazały się najdroższą edycją w ostatnich latach. Z danych udostępnionych przez Gminny Ośrodek Kultury oraz Centrum Sportu i Promocji wynika, że wydatki na wydarzenie wzrosły bli…</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
-</item>
-<item>
 <title><![CDATA[ Kobiety dostaną wezwania wojskowe. Podano roczniki i zawody na 2027 rok ]]></title>
 <link>https://trybunalski.pl/wiadomosci/kobiety-dostana-wezwania-wojskowe-podano-roczniki-i-zawody-na-2027-rok/AGq3vXCZPvj4uBdoeRm1</link>
 <guid isPermaLink="false">b9d7a8432cd6f3ec9bf72cf946f2bc5e9c8562ae</guid>
@@ -3587,6 +3597,16 @@
 <enclosure url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/belchatow/articles/image/9f0d8e79-c651-44f4-9c3a-95a9952b8ace"/>
+</item>
+<item>
+<title><![CDATA[ Tyle bierze Maryla Rodowicz za koncert w 2026 r. Wiemy, jaki rachunek dostała gmina ]]></title>
+<link>https://trybunalski.pl/wiadomosci/tyle-bierze-maryla-rodowicz-za-koncert-w-2026-r-wiemy-jaki-rachunek-dostala-gmina/Th2tuafVMbKN1ZJvow7Z</link>
+<guid isPermaLink="false">6b66dc3896474a577341bfbc338ab69c806ff9ce</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" alt="miniatura"/></p><p>Organizacja dużych imprez plenerowych z roku na rok staje się dla samorządów coraz poważniejszym obciążeniem budżetowym. Przekonała się o tym gmina Bełchatów, w której tegoroczne dożynki – zorganizowane w Domiechowicach – okazały się najdroższą edycją w ostatnich latach. Z danych udostępnionych przez Gminny Ośrodek Kultury oraz Centrum Sportu i Promocji wynika, że wydatki na wydarzenie wzrosły bli…</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/fa367dd8-5f2c-4568-ada8-0bca59a31e54"/>
 </item>
 <item>
 <title><![CDATA[ Stopnie alarmowe w woj. łódzkim i całej Polsce. Premier podjął decyzję, służby apelują do mieszkańców ]]></title>
@@ -3769,16 +3789,6 @@
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/39df2beb-7753-4dde-ab04-2387ef8e900b"/>
 </item>
 <item>
-<title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
-<link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
-<guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
-<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" alt="miniatura"/></p><p>Zatkane rury, uszkodzone urządzenia i konieczność przeprowadzania kosztownych napraw. Z takimi problemami musi mierzyć się Przedsiębiorstwo Komunalne w Moszczenicy. Jak wynika z opublikowanego przez spółkę komunikatu, do poważnych awarii sieci kanalizacyjnej przyczyniają się sami użytkownicy.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
-</item>
-<item>
 <title><![CDATA[ Polska ma już 12 maszyn F-35. Najnowsze przyleciały do Łasku ]]></title>
 <link>https://trybunalski.pl/wiadomosci/polska-ma-juz-12-maszyn-f-35-najnowsze-przylecialy-do-lasku/KStD4dYuP584ql7GZvOg</link>
 <guid isPermaLink="false">acd2b90a95194df9e091ec13fcf21ecd0cfeef83</guid>
@@ -3787,6 +3797,16 @@
 <enclosure url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/ezdunska/articles/image/8ca89057-93c6-420a-9fef-67d60ecf2992"/>
+</item>
+<item>
+<title><![CDATA[ Myśleli, że wszystko zniknie w toalecie. W gminie mają poważny problem, jest apel do mieszkańców ]]></title>
+<link>https://trybunalski.pl/wiadomosci/mysleli-ze-wszystko-zniknie-w-toalecie-w-gminie-maja-powazny-problem-jest-apel-do-mieszkancow/lsDBny8QG7HmdGHA1oSA</link>
+<guid isPermaLink="false">72a34ecd4a5cb939e114310f32bc347cdd232936</guid>
+<pubDate>Thu, 26 Nov 2026 17:00:00 +0000</pubDate>
+<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" alt="miniatura"/></p><p>Zatkane rury, uszkodzone urządzenia i konieczność przeprowadzania kosztownych napraw. Z takimi problemami musi mierzyć się Przedsiębiorstwo Komunalne w Moszczenicy. Jak wynika z opublikowanego przez spółkę komunikatu, do poważnych awarii sieci kanalizacyjnej przyczyniają się sami użytkownicy.</p> ]]></description>
+<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" type="image/*"/>
+<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f" medium="image"/>
+<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/4ca2c5ae-ef80-4cb8-9fa2-60fa9165105f"/>
 </item>
 <item>
 <title><![CDATA[ Ruszają kontrole w gminach. Co dokładnie będą sprawdzać? ]]></title>
@@ -3987,25 +4007,5 @@
 <enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/1c781740-ddd9-41ac-a714-63b9d161fc43" type="image/*"/>
 <media:content url="https://static.trybunalski.pl/trybunalski/articles/image/1c781740-ddd9-41ac-a714-63b9d161fc43" medium="image"/>
 <media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/1c781740-ddd9-41ac-a714-63b9d161fc43"/>
-</item>
-<item>
-<title><![CDATA[ Tylko dwa przystanki w województwie łódzkim. Wyjątkowe relikwie z Włoch przyjadą do naszego miasta ]]></title>
-<link>https://trybunalski.pl/wiadomosci/tylko-dwa-przystanki-w-wojewodztwie-lodzkim-wyjatkowe-relikwie-z-wloch-przyjada-do-naszego-miasta/AzCBUv9cWPHYC4K48NkR</link>
-<guid isPermaLink="false">9f916ba55e0fcae9582560dd8b2aaef2c912312e</guid>
-<pubDate>Wed, 25 Nov 2026 11:34:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/539e510e-a293-4acd-8540-4cd54cff03ef" alt="miniatura"/></p><p>Mieszkańcy Piotrkowa będą mieli okazję zobaczyć z bliska wyjątkowe relikwie. W naszym mieście odbędzie się peregrynacja figury oraz relikwii św. Gerarda Majelli, sprowadzonych z Włoch. Podróż w Polsce rozpoczęła się na Jasnej Górze. Relikwie od kilku tygodni trafiają do kolejnych polskich miast, gromadząc rzesze wiernych. Przed tygodniem gościły w Łodzi, teraz nadszedł czas na Piotrków Trybunalski…</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/539e510e-a293-4acd-8540-4cd54cff03ef" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/539e510e-a293-4acd-8540-4cd54cff03ef" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/539e510e-a293-4acd-8540-4cd54cff03ef"/>
-</item>
-<item>
-<title><![CDATA[ Akcja poszukiwawcza w powiecie piotrkowskim. Na miejscu wszystkie służby ]]></title>
-<link>https://trybunalski.pl/wiadomosci/na-sygnale/akcja-poszukiwawcza-w-powiecie-piotrkowskim-na-miejscu-wszystkie-sluzby/iNtUJJiFNlCaeUEkvGJd</link>
-<guid isPermaLink="false">3c8a727e97b930ab27b770b8b741e9043b30612b</guid>
-<pubDate>Wed, 25 Nov 2026 11:30:00 +0000</pubDate>
-<description><![CDATA[ <p><img src="https://static.trybunalski.pl/trybunalski/articles/image/e01e8e54-4d17-4209-b359-3525a15991c2" alt="miniatura"/></p><p>Około godziny 16:00 do dyżurnego Komendy Miejskiej Policji w Piotrkowie Trybunalskim wpłynęła informacja o 52-letnim mężczyźnie, który znajdując się w kryzysie emocjonalnym, wyszedł z domu i skierował się w stronę pobliskiego lasu. Ze względu na okoliczności zgłoszenia oraz warunki pogodowe natychmiast rozpoczęto poszukiwania.</p> ]]></description>
-<enclosure url="https://static.trybunalski.pl/trybunalski/articles/image/e01e8e54-4d17-4209-b359-3525a15991c2" type="image/*"/>
-<media:content url="https://static.trybunalski.pl/trybunalski/articles/image/e01e8e54-4d17-4209-b359-3525a15991c2" medium="image"/>
-<media:thumbnail url="https://static.trybunalski.pl/trybunalski/articles/image/e01e8e54-4d17-4209-b359-3525a15991c2"/>
 </item>
 </channel></rss>
